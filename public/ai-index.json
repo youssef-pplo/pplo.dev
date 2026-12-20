@@ -49,10 +49,10 @@
       "description": "AI system for Arabic grammatical analysis with 4 years of R&D."
     },
     {
-      "name": "Steam1st Store",
-      "url": "https://steam1st.store",
-      "category": "E-Commerce / Backend",
-      "description": "Gaming top-up store built with Flask backend, PostgreSQL, and payment gateways."
+      "name": "ArabicPDF",
+      "url": "https://github.com/youssef-pplo/arabicpdf",
+      "category": "Python / PDF Processing",
+      "description": "Locally extracts clean text from Arabic PDFs, with OCR support for scanned pages."
     },
     {
       "name": "Alcoders",
@@ -67,10 +67,6 @@
       "description": "Educational platform serving biology students in Egyptian secondary schools."
     },
     {
-      "name": "PPLO-GPT",
-      "url": "https://pplo.vercel.app",
-      "category": "AI / ChatBot",
-      "description": "Conversational AI assistant built with Python and machine learning."
     },
     {
       "name": "Kotobee",

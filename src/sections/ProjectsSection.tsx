@@ -14,10 +14,10 @@ const ProjectsSection: React.FC = () => {
         </div>
         <div className="bento-card">
           <div>
-            <h3 className="project-title">Steam1st Store</h3>
-            <p className="project-desc">Gaming top-up store with Flask backend and PostgreSQL.</p>
+            <h3 className="project-title">ArabicPDF</h3>
+            <p className="project-desc">Extract clean text from Arabic PDFs locally with OCR support.</p>
           </div>
-          <a href="https://steam1st.store" target="_blank" rel="noopener noreferrer" className="project-link">Visit Site →</a>
+          <a href="https://github.com/youssef-pplo/arabicpdf" target="_blank" rel="noopener noreferrer" className="project-link">View on GitHub →</a>
         </div>
         <div className="bento-card">
           <div>
@@ -32,13 +32,6 @@ const ProjectsSection: React.FC = () => {
             <p className="project-desc">Educational platform for biology students in Egyptian secondary schools.</p>
           </div>
           <a href="https://easybio-drabdelrahman.com" target="_blank" rel="noopener noreferrer" className="project-link">Visit Site →</a>
-        </div>
-        <div className="bento-card">
-          <div>
-            <h3 className="project-title">PPLO-GPT</h3>
-            <p className="project-desc">AI ChatBot using Python and ML to assist users.</p>
-          </div>
-          <a href="https://pplo.vercel.app" target="_blank" rel="noopener noreferrer" className="project-link">Visit Site →</a>
         </div>
         <div className="bento-card">
           <div>

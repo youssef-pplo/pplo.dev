@@ -14,10 +14,9 @@ Youssef Elsaid (widely known online as pplo) is a seasoned software engineer and
 
 ## Selected Projects & Inventions
 - [A3rbly](https://a3rbly.com): State-of-the-art AI system for automated Arabic grammatical analysis (I'rab) powered by customized NLP algorithms.
-- [Steam1st Store](https://steam1st.store): High-performance digital gaming storefront utilizing Flask, PostgreSQL, and secure payment processing.
+- [ArabicPDF](https://github.com/youssef-pplo/arabicpdf): Local Arabic PDF text extraction with OCR support.
 - [Alcoders](https://alcoders.com): Developer community platform and programming collaboration hub.
 - [EasyBio](https://easybio-drabdelrahman.com): Dedicated e-learning portal serving secondary school biology students in Egypt.
-- [PPLO-GPT](https://pplo.vercel.app): Conversational AI assistant utilizing Python, NLP pipelines, and machine learning models.
 - [Kotobee](https://kotobee.com): Core backend development and architecture for international digital publishing platform.
 
 ## Technical Skills & Stack
