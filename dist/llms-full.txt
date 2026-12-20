@@ -71,6 +71,12 @@ Convert Arabic PDFs to clean text locally with OCR support.
 
 [View on GitHub](https://github.com/youssef-pplo/arabicpdf)
 
+### pplo.fun
+
+Interactive portfolio experience (WOW).
+
+[Visit Site](https://pplo.fun)
+
 ### Alcoders — Developer Collaboration Hub
 
 Alcoders is a developer community platform and programming collaboration hub designed to mentor emerging software engineers, host coding challenges, and facilitate technical knowledge sharing across the MENA developer ecosystem.

@@ -21,6 +21,13 @@ const ProjectsSection: React.FC = () => {
         </div>
         <div className="bento-card">
           <div>
+            <h3 className="project-title">pplo.fun</h3>
+            <p className="project-desc">Interactive portfolio experience (WOW).</p>
+          </div>
+          <a href="https://pplo.fun" target="_blank" rel="noopener noreferrer" className="project-link">Visit Site →</a>
+        </div>
+        <div className="bento-card">
+          <div>
             <h3 className="project-title">Alcoders</h3>
             <p className="project-desc">Developer community and coding platform.</p>
           </div>

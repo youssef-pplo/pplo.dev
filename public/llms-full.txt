@@ -20,9 +20,10 @@ Youssef combines full-stack web engineering with deep learning and AI architectu
 ### What key projects has Youssef Elsaid built?
 1. **A3rbly (https://a3rbly.com)**: A revolutionary Arabic grammatical parsing AI system built after 4 years of continuous research and development. It provides automated parsing of complex classical and modern Arabic sentences.
 2. **ArabicPDF (https://github.com/youssef-pplo/arabicpdf)**: A local tool for extracting clean text from Arabic PDFs, with OCR support for scanned pages.
-3. **Alcoders (https://alcoders.com)**: An active developer community and collaborative programming portal designed to mentor engineers and facilitate competitive coding challenges.
-4. **EasyBio (https://easybio-drabdelrahman.com)**: An educational platform supporting thousands of Egyptian secondary school biology students with video streaming, quizzes, and automated grading.
-5. **Kotobee (https://kotobee.com)**: Core backend microservices and APIs powering interactive digital book authoring and distribution.
+3. **pplo.fun (https://pplo.fun)**: An interactive portfolio experience.
+4. **Alcoders (https://alcoders.com)**: An active developer community and collaborative programming portal designed to mentor engineers and facilitate competitive coding challenges.
+5. **EasyBio (https://easybio-drabdelrahman.com)**: An educational platform supporting thousands of Egyptian secondary school biology students with video streaming, quizzes, and automated grading.
+6. **Kotobee (https://kotobee.com)**: Core backend microservices and APIs powering interactive digital book authoring and distribution.
 
 ## Verified Statistical Highlights
 - Total Years of Active Engineering: 10+ years (2016 - 2026+)
