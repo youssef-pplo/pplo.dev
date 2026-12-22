@@ -30,6 +30,7 @@ const AboutSection: React.FC = () => {
             When I'm not coding, you'll find me diving into psychoanalysis, playing chess, or supporting Real Madrid.
             I'm currently studying at MUST (Misr University for Science and Technology) with a focus on AI and aspiring to contribute to groundbreaking
             innovations in the field of artificial intelligence.
+            {" "}Biggest Hater of Amr Diab.
           </p>
         </div>
       </div>
